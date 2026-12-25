@@ -4,14 +4,14 @@ import { pageMetadata } from "@/config/page-metadata";
 import { buildFaqSchema, buildWebPageSchema } from "@/lib/seo/schema";
 
 const faqs = [
-  { q: "Are the catalogue products ready for launch?", a: "No. Product names, prices, specifications, stock, images and minimum quantities are demonstration content and must be replaced with verified business information." },
+  { q: "Are the prices and product details final?", a: "Not yet. Prices, specifications, stock, images and minimum quantities are confirmed with you before any order." },
   { q: "Where are the footballs manufactured?", a: "The brand position is factory-developed footballs manufactured in Sialkot, Pakistan." },
   { q: "Do you offer certified footballs?", a: "Certification information is available on request. A product should not be described as certified or approved unless documentation confirms the exact claim." },
-  { q: "Can I order one football?", a: "The demonstration catalogue supports individual cart requests, but actual retail availability and stock must be confirmed before launch." },
+  { q: "Can I order one football?", a: "You can request single footballs through the cart. Retail availability and stock are confirmed with your order." },
   { q: "What is the minimum custom order?", a: "Minimum quantities depend on construction, materials, printing and packaging and must be confirmed for the request." },
   { q: "Can I get a sample?", a: "Samples may be available depending on the product and project. Cost, timing and shipping are confirmed during the inquiry." },
   { q: "How long does custom production take?", a: "A production timeline is confirmed after specifications, artwork and any sample requirements are approved." },
-  { q: "Do prices include shipping and tax?", a: "No. Catalogue prices are demonstration base prices. Shipping, duties and taxes are confirmed during order processing." },
+  { q: "Do prices include shipping and tax?", a: "No. Catalogue prices are indicative base prices. Shipping, duties and taxes are confirmed during order processing." },
   { q: "Are currency conversions live?", a: "No. EUR, GBP and CAD values use centralized static exchange-rate estimates and retain the original USD price." },
   { q: "How does ordering work without online checkout?", a: "The cart generates a structured WhatsApp or email order request. No payment is taken on this static website unless a verified external hosted-payment link is added to a product." },
   { q: "Can retailers create private-label products?", a: "Yes. Product specification, original artwork, packaging, documentation, quantities and destination requirements can be discussed." },
